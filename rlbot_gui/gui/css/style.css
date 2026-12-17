@@ -349,3 +349,7 @@ button.icon-button {
   font-weight: bold;
   color: rgb(27, 27, 27);
 }
+/* Keep top-right toasts below the navbar buttons */
+.b-toaster.b-toaster-top-right .b-toaster-slot {
+	top: 4.5rem;
+}
