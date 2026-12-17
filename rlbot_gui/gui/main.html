@@ -28,6 +28,11 @@
 			<router-view @background-change="changeBackgroundImage"></router-view>
 		</keep-alive>
 
+		<b-toast id="v5-release-toast" v-model="showV5Toast" title="RLBot v5 🎉" toaster="b-toaster-top-right" auto-hide-delay="60000" no-hover-pause>
+			RLBot v5 has been released!<br>
+			Download it from <a href="https://www.rlbot.org" target="_blank">www.rlbot.org</a>!
+		</b-toast>
+
 		<div id="javascript-trouble" class="container pt-5">
 			<div class="card">
 				<div class="card-body">

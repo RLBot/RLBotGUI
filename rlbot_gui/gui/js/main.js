@@ -36,7 +36,11 @@ const app = new Vue({
     store: store,
     el: '#app',
     data: {
-        bodyStyle: null
+        bodyStyle: null,
+        showV5Toast: false
+    },
+    mounted: function() {
+        setTimeout(() => { this.showV5Toast = true; }, 3000);
     },
     methods: {
         changeBackgroundImage: function(bodyStyle) {
